@@ -1,5 +1,5 @@
 {% set name = "pygwalker" %}
-{% set version = "0.5.0.2" %}
+{% set version = "0.5.0.3" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/pygwalker-{{ version }}.tar.gz
-  sha256: a6a94a16c043666c118cdb0338204dd611808c49aba47576c999c2f0b3a13e99
+  sha256: 3251bee142ebc0b316b4a6dd57ba98d01ef886482a19d27f72b3c4c73a5096cb
 
 build:
   entry_points:
