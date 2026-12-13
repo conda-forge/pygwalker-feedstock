@@ -30,7 +30,7 @@ requirements:
     - arrow
     - astor
     - cachetools
-    - python-duckdb <2.0.0,>=0.10.4
+    - python-duckdb >=0.10.4,<2.0.0
     - gw-dsl-parser ==0.1.49.1
     - ipylab <=1.0.0
     - ipython
@@ -45,7 +45,9 @@ requirements:
     - pydantic
     - pytz
     - requests
+    # segment-analytics-python ==2.2.3 is called analytics-python
     - analytics-python ==2.2.3
+    # quickjs is called python-quickjs 1.19.4
     - python-quickjs
     - sqlalchemy
     - sqlglot >=23.15.8
@@ -60,6 +62,13 @@ tests:
       python_version:
         - ${{ python_min }}.*
         - "*"
+        - "*"
+  - requirements:
+      run:
+        - pip
+        - python ${{ python_min }}.*
+    script:
+      - pygwalker --help
 
 about:
   homepage: https://kanaries.net/pygwalker
@@ -68,6 +77,8 @@ about:
   summary: "pygwalker: turn your data into an interactive UI for data exploration and visualization"
   description: |
     pygwalker: turn your data into an interactive UI for data exploration and visualization
+  repository: https://github.com/Kanaries/pygwalker
+  documentation: https://github.com/Kanaries/pygwalker?tab=readme-ov-file
 
 extra:
   recipe-maintainers:
