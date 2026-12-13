@@ -3,11 +3,11 @@ About pygwalker-feedstock
 
 Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/pygwalker-feedstock/blob/main/LICENSE.txt)
 
-Home: https://pypi.org/project/pygwalker/
+Home: https://kanaries.net/pygwalker
 
 Package license: Apache-2.0
 
-Summary: pygwalker: Combining Jupyter Notebook with a Tableau-like UI
+Summary: pygwalker: turn your data into an interactive UI for data exploration and visualization
 
 pygwalker: turn your data into an interactive UI for data exploration and visualization
 
