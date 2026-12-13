@@ -9,6 +9,10 @@ Package license: Apache-2.0
 
 Summary: pygwalker: turn your data into an interactive UI for data exploration and visualization
 
+Development: https://github.com/Kanaries/pygwalker
+
+Documentation: https://github.com/Kanaries/pygwalker?tab=readme-ov-file
+
 pygwalker: turn your data into an interactive UI for data exploration and visualization
 
 Current build status
