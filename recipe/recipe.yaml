@@ -16,6 +16,8 @@ build:
   number: 1
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
+  entry_points:
+    - pygwalker = bin.pygwalker_command:main
 
 requirements:
   host:
