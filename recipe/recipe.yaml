@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "0.5.0.4"
+  version: "0.5.0.5"
 
 package:
   name: pygwalker
@@ -10,10 +10,10 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/p/pygwalker/pygwalker-${{ version }}.tar.gz
-  sha256: 99df9d3efef303887537ed5abf719d3705f3c5bc68a609b891d4bd382114cffa
+  sha256: c7dd9c26d9e3be8afb563db9b8f81f971d5e60fa37825d7111ff901f3f8f10fd
 
 build:
-  number: 1
+  number: 0
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
   python:
